@@ -6,11 +6,11 @@
 
 :root {
   --black: #111111;
-  --white: #ffffff;
-  --bg: #f8f6f3;
+  --white: #fdf8f2;
+  --bg: #f5ede0;
   --gold: #c9a97a;
   --text-muted: #555;
-  --border: #e0dcd6;
+  --border: #e8dfd4;
 }
 
 html { scroll-behavior: smooth; }
@@ -65,13 +65,16 @@ nav {
 }
 
 .img-circle {
-  width: 130px;
-  height: 130px;
+  width: 140px;
+  height: 140px;
   border-radius: 50%;
   object-fit: cover;
   object-position: center top;
   border: 2px solid var(--gold);
   margin-bottom: 24px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .hero-tag {
@@ -102,26 +105,35 @@ h1 {
 .btn-vc {
   display: inline-block;
   background: var(--black);
-  color: var(--white);
+  color: #fdf8f2;
   padding: 14px 30px;
   border-radius: 8px;
   text-decoration: none;
   font-size: 13px;
   letter-spacing: 1.5px;
   text-transform: uppercase;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
   transition: background 0.2s;
 }
 
 .btn-vc:hover { background: var(--gold); color: var(--black); }
 
-/* BLOCS */
+/* BLOCS — centrés et pas toute la largeur */
+.blocks-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 16px;
+  gap: 20px;
+}
+
 .block {
   background: var(--white);
-  margin: 16px 24px;
-  padding: 40px 32px;
+  width: 100%;
+  max-width: 560px;
+  padding: 36px 32px;
   border-top: 3px solid var(--black);
-  border-radius: 10px;
+  border-radius: 12px;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
 }
 
@@ -135,9 +147,9 @@ h1 {
 
 h2 {
   font-family: 'Playfair Display', serif;
-  font-size: 28px;
+  font-size: 26px;
   font-weight: 700;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 
 .block p {
@@ -152,7 +164,7 @@ h2 {
   color: var(--white);
   padding: 56px 32px;
   text-align: center;
-  margin-top: 16px;
+  margin-top: 8px;
 }
 
 .follow .block-tag { color: var(--gold); }
@@ -198,7 +210,7 @@ footer {
 
 /* RESPONSIVE */
 @media (max-width: 600px) {
-  h1 { font-size: 30px; }
-  .block { margin: 12px 12px; padding: 28px 20px; }
+  h1 { font-size: 28px; }
+  .block { padding: 28px 20px; }
   .hero { padding: 40px 20px; }
 }
